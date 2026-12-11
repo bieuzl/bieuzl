@@ -1,44 +1,75 @@
-# Gabriel de França Castro
+<img src='https://capsule-render.vercel.app/api?type=waving&color=89CFF0&height=120&section=header' width='100%'/>
 
-Construindo ferramentas de **IA generativa**, **orquestração multiagente** e **automação** · ADS @ Faculdade Impacta · São Paulo, SP
+![Apresentação](https://readme-typing-svg.demolab.com/?lines=Hello!+My+name+is+Gabriel.;&center=true&vCenter=true&size=45&width=1000&color=89CFF0&font='Poppins')
 
-[Portfólio](https://my-portfolio-seven-beryl-94.vercel.app) · [LinkedIn](https://www.linkedin.com/in/bieuzl) · [E-mail](mailto:Gabrielcastro.dev01@gmail.com)
+
+## About me
+
+Currently, student of Systems Analysis and Development at Faculdade Impacta. Proactivity, communication, and leadership in academic and real-world projects are strong characteristics, always aiming for solid development. Active participation in challenges and creating practical applications, seeking to continuously improve skills in computing, backend engineering, and innovation.
+
+<div align="center">
+
+[![Linkedin](https://img.icons8.com/?size=50&id=xuvGCOXi8Wyg&format=png&color=000000)](https://www.linkedin.com/in/SEU-LINKEDIN)
+[![Gmail](https://img.icons8.com/?size=50&id=P7UIlhbpWzZm&format=png&color=000000)](mailto:SEU-EMAIL@gmail.com)
+
+</div>
+
+
+## 💻 Areas
+
+### Backend Development, Systems Architecture & AI
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+## 👨‍💻 My Skills
+
+<div align="center">
+
+| Area | Skills |
+| :--- | :--- |
+| **Languages** | Portuguese, English |
+| **Programming** | Java, SQL |
+| **Database** | PostgreSQL |
+| **Methodologies** | SCRUM, Kanban, Agile |
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+### Languages:
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java" />
+</div>
 
 ---
 
-## Projeto principal — [Ayllu](https://github.com/bieuzl/ayllu)
+### Frameworks:
 
-[![Release](https://img.shields.io/github/v/release/bieuzl/ayllu?label=release)](https://github.com/bieuzl/ayllu/releases)
-[![CI](https://github.com/bieuzl/ayllu/actions/workflows/ci.yml/badge.svg)](https://github.com/bieuzl/ayllu/actions/workflows/ci.yml)
-
-Orquestrador visual desktop open source para agentes de IA, com integração via **MCP**, **CLIs** e modelos locais via **Ollama**.
-
-- **Stack:** Electron, Node.js, TypeScript, Canvas 2D, WebSocket, SQLite e Docker Compose.
-- **Entrega:** instaladores automatizados para **macOS (arm64)** e **Windows (x64)** com CI multiplataforma e validação Docker.
-- **Em evolução:** modo multiplayer em tempo real.
-
-[Repositório](https://github.com/bieuzl/ayllu) · [Documentação](https://bieuzl.github.io/ayllu/) · [Releases](https://github.com/bieuzl/ayllu/releases)
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring" />
+</div>
 
 ---
 
-## Outros projetos
+### Tools:
 
-| Projeto | O que é | Stack principal | Status |
-|---|---|---|---|
-| **Ayni CRM** | Plataforma comercial inteligente com os agentes `Asta` e `Atlas` (Gemini). Fundador e responsável por IA (equipe de 2). | React, TypeScript, Vite, GSAP, Supabase, PostgreSQL, Deno, Asaas, Resend, ZapSign | MVP em validação interna *(repo privado — demo sob consulta)* |
-| [**Financer AI**](https://github.com/EzequielMags/FinancerAI) | Gestão financeira via WhatsApp com interpretação de mensagens por LLM *(colaborativo)*. | Java 17, Spring Boot, PostgreSQL, Node.js, Fastify, Gemini, WhatsApp Cloud API | Protótipo de portfólio |
-| [**Sabor Local**](https://github.com/bieuzl/sabor-local) | App mobile de delivery compilado e validado em iPhone via Xcode *(acadêmico, Grupo FN)*. | Flutter, Dart, Firebase, Xano, Brevo, Asaas | Concluído |
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgres" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-original.svg" height="40" alt="trello" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" height="40" alt="notion" />
+</div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## Como trabalho e stack
+## 🐍 Activity
 
-Desenvolvo projetos com **engenharia assistida por IA**, apoiado em fundamentos de lógica de programação, Java, HTML e bancos relacionais.
-
-- **IA e agentes:** GenAI, LLMs, Prompt/Context Engineering, orquestração multiagente, MCP, Skills, Tool Calling, otimização de tokens, Ollama, OpenAI/Codex, Anthropic/Claude, Google Gemini e Antigravity.
-- **Aplicações:** TypeScript, JavaScript, Node.js, Electron, React, Vite, GSAP, Java, Spring Boot, Fastify e Flutter/Dart.
-- **Dados, integrações e entrega:** REST, WebSocket, webhooks, SQLite, PostgreSQL, Supabase, Docker Compose, Git, GitHub Actions, Vercel e Render.
-
----
-
-Aberto a oportunidades de **estágio ou júnior** em IA, automação ou desenvolvimento de software (remoto, híbrido ou presencial em São Paulo).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bieuzl/bieuzl/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bieuzl/bieuzl/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/bieuzl/bieuzl/output/github-contribution-grid-snake.svg">
+</picture>
